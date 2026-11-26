@@ -9,9 +9,9 @@ Restoring a project library from a `renv.lock` file can generally be accomplishe
 
 You could technically complete just these two steps for this exercise, and you would essentially be finished. However, the exercise is designed to help you understand the process of restoring a project library, and to help you see what happens when your project library does not match the required packages laid out in `renv.lock` file.
 
-## Instructions
-
 The lockfile is updated on `main` each month using the current R release. It records a specific R and package environment, so restoring it with a different R release may fail. Check the `R` → `Version` fields near the top of `renv.lock` and, if possible, use that R version for this exercise. The monthly update keeps the lockfile recent but cannot guarantee compatibility with every R release.
+
+## Instructions
 
 1. Open the `restore-exercises.Rproj` file.
    - Upon opening, you should be greeted with a message similar to this:
