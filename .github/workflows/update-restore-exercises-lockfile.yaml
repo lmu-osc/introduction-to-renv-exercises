@@ -29,6 +29,8 @@ jobs:
         working-directory: restore-exercises
         run: |
           Rscript -e 'renv::install(c("dplyr", "tidyr", "ggplot2", "rmarkdown"), prompt = FALSE)'
+          Rscript -e 'renv::upgrade(prompt = FALSE)'
+          Rscript -e 'renv::update(prompt = FALSE)'
           Rscript -e 'renv::snapshot(prompt = FALSE)'
 
       - name: Commit lockfile update
