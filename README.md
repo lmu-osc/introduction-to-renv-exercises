@@ -14,9 +14,9 @@ This repo is the companion to the [Introduction to renv](https://lmu-osc.github.
 
 ## Forking this Repo
 
-To complete the exercises in this repository, we recommend forking this repo.
+To complete the exercises in this repository, we recommend forking this repo and then cloning the fork to your personal computer.
 
-If you have already completed the [Introduction to version Control with git and GitHub within RStudio](https://lmu-osc.github.io/Introduction-RStudio-Git-GitHub/) tutorial, your computer already be set up to complete everything needed for forking.
+If you have already completed the [Introduction to version Control with git and GitHub within RStudio](https://lmu-osc.github.io/Introduction-RStudio-Git-GitHub/) tutorial, your computer should already be set up to complete everything needed for forking.
 
 If you have not completed that tutorial _or_ you have not independently set-up git and GitHub, then you can skip to the Zip File section below.
 
